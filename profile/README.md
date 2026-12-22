@@ -1,6 +1,7 @@
 # Digital Species IO
 
 **Driven by Curiosity. Built with Purpose.** Independent software and publishing studio: practical guides, Mac and iPad apps, games, and scientific software.
+
 🌐 **Website:** [digitalspecies.io](https://digitalspecies.io) | ✉️ **Contact:** [hello@digitalspecies.io](mailto:hello@digitalspecies.io)
 
 ---
